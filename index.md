@@ -6,5 +6,6 @@ Assignments. Pick the one you were sent.
 - **[Data Engineer](data-engineer-challenge/)** — incremental pipeline, duplicate customer resolution, data quality checks.
 - **[AI Engineer](ai-engineer-challenge/)** — LLM reviewer for keyword transaction labels, credit impact of mislabels, production rollout.
 - **[UI/UX Lead](ui-ux-lead-challenge/)** — research Fundo and its competitors, pick the improvement we need most, and show it in a short prototype.
+- **[UI/UX Lead v2](ui-ux-lead-challenge-v2/)** — 2-hour Apply Now audit and mobile redesign, with a short measurement and AI-workflow note.
 
 Questions about scope are welcome. Reply to the email you received.
