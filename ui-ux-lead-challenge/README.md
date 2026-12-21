@@ -87,7 +87,7 @@ Show:
 A redesign is a guess until customers tell us otherwise. Tell us, briefly, how you would find out:
 
 - **Before you build** — how you would talk to customers. Who you would recruit, how many, and the five questions you would ask. What would change your mind.
-- **The experiment** — an A/B test of your change: the hypothesis, the primary metric, the guardrail metrics that must not get worse (for a lender, more completed applications is not good if they are worse applications), and roughly how long it needs to run at our traffic. Say what you assumed about traffic.
+- **The experiment** — an A/B test of your change: the hypothesis, the primary metric, the guardrail metrics that must not get worse (for merchant cash advance and revenue-based financing, more completed applications is not good if they are worse applications), and roughly how long it needs to run at our traffic. Say what you assumed about traffic.
 - **The instrumentation** — the events you would track, screen by screen, so we can see time per screen and where people leave. We use Amplitude today for analytics and experiments. If you would add or replace a tool — session replay, surveys, a heatmap, a research platform — name it and say why it is worth it.
 - **Conversion tracking** — how you would track the conversion ideas from Part 1: the funnel you would build (each step to the next, and start to SSN), how you split it (device, traffic source, income type, new or returning), the numbers you would watch each week, and how you tell a real lift from noise or from a change in traffic.
 - **The result that makes you undo it.**
